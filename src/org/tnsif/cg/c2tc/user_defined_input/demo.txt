@@ -1,0 +1,5 @@
+The process of how a Java program executes.
+You write your Java program in a text editor or an Integrated Development Environment (IDE) like IntelliJ IDEA, Eclipse, or NetBeans. Java programs are typically saved with a `.java` extension.
+Compilation Java is a compiled language, so the next step is to compile your source code. This is done using the Java compiler (`javac`), which translates your human-readable Java code into bytecode. Bytecode is a set of instructions understandable by the Java Virtual Machine (JVM) rather than specific to any particular hardware or operating system.
+
+
